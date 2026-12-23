@@ -1,0 +1,74 @@
+![tasc.](https://raw.githubusercontent.com/tasc-run/.github/main/profile/assets/banner.svg)
+
+# One device. Many identities.
+
+**The open personal computing platform.**
+
+Open by design. Offline first. Modular by nature. Intelligent when needed.
+
+## About
+
+Tasc is an open-source platform for modular, programmable personal computing.
+
+Our design combines an embedded operating system, installable WebAssembly applications, a compiled declarative UI framework, interchangeable software cartridges, personal AI services and extensible hardware.
+
+The first reference device is the LILYGO T-Deck Pro, but Tasc is designed to evolve across multiple hardware platforms. The current experiments run on a development computer. Hardware validation is still required.
+
+## Manifesto
+
+Personal computing should be personal again.
+
+Your device. Your applications. Your data.
+
+No mandatory cloud.<br>
+No vendor lock-in.<br>
+No unnecessary distractions.
+
+**Carry what matters.**
+
+## Ecosystem
+
+![Workspace connects Core, Registry, Link, Specs, Web and Gateway.](https://raw.githubusercontent.com/tasc-run/.github/main/profile/assets/ecosystem.svg)
+
+Each repository has a defined role. The last column shows what you can try today.
+
+| Repository | Scope | Available today |
+| --- | --- | --- |
+| [Core](https://github.com/tasc-run/core) | Operating system, runtime, compiler, UI and SDK | Host-side manifest inspector |
+| [Specs](https://github.com/tasc-run/specs) | Open specifications and protocols | Draft RFC, examples and decision records |
+| [Registry](https://github.com/tasc-run/registry) | Applications, components and cartridges | Sample catalog and reproducible index |
+| [Gateway](https://github.com/tasc-run/gateway) | Personal AI, MCP and synchronization | Local revision comparison |
+| [Link](https://github.com/tasc-run/link) | Companion applications | Command-line sync preview |
+| [Web](https://github.com/tasc-run/web) | Public website and documentation | Static site sources and getting-started guide |
+| [Workspace](https://github.com/tasc-run/workspace) | Multi-repository development environment | Checkout helper, checks and design system |
+
+## Architecture
+
+![Target design. The TSX-to-WASM compiler produces applications for a WebAssembly runtime on native services and hardware abstraction. Software cartridges, companion applications and a personal gateway are planned.](https://raw.githubusercontent.com/tasc-run/.github/main/profile/assets/architecture.svg)
+
+A cartridge would select a set of applications for a particular use. The [first proposal](https://github.com/tasc-run/specs/blob/main/rfcs/0001-cartridge-manifest.md) explores how to describe that set. An offline device should be useful on its own, with a companion and personal gateway available by choice.
+
+## Project status
+
+**Early development — establishing the foundations.**
+
+- **Implemented** — local checks, sample data, catalog generation and development guides.
+- **Experimental** — cartridge manifests and an offline synchronization preview using fixtures.
+- **Planned** — the operating system, compiler, WebAssembly runtime, UI, installable software, native companions and optional AI services.
+- **Hardware validation required** — boot, power, display, input and memory on the LILYGO T-Deck Pro. No device build is available.
+
+## Get involved
+
+[Website source](https://github.com/tasc-run/web/tree/main/public) · [Documentation](https://github.com/tasc-run/workspace/blob/main/docs/index.md) · [Roadmap](https://github.com/orgs/tasc-run/projects/1) · [RFCs](https://github.com/tasc-run/specs/tree/main/rfcs)
+
+[Issues](https://github.com/tasc-run/core/issues) · [Discussions](https://github.com/tasc-run/.github/discussions) · [Contribution guidelines](https://github.com/tasc-run/.github/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/tasc-run/.github/blob/main/SECURITY.md)
+
+## License
+
+Open source is the project’s goal. A license has not yet been adopted for the code, data or brand assets. Until terms are published, please do not assume permission to redistribute them. Third-party tools and typefaces retain their own licenses.
+
+---
+
+Founded on December 23, 2026.
+
+`https://tasc.run` · Domain verified. Website launch pending.
