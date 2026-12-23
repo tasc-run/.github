@@ -35,7 +35,7 @@ No unnecessary distractions.
 - **[Registry](https://github.com/tasc-run/registry)** — Applications, components and cartridges. Browse the sample catalog and rebuild the index.
 - **[Gateway](https://github.com/tasc-run/gateway)** — Personal AI, MCP and synchronization. Try the local revision comparison.
 - **[Link](https://github.com/tasc-run/link)** — Companion applications. Try the command-line sync preview.
-- **[Web](https://github.com/tasc-run/web)** — Public website and documentation. Explore the theme picker and getting-started guide in the site sources.
+- **[Web](https://github.com/tasc-run/web)** — Public website and documentation. Astro builds the home page and guide with the same theme and control definitions as the Core previews.
 - **[Workspace](https://github.com/tasc-run/workspace)** — Multi-repository development environment. Use the checkout helper, checks and design system.
 - **[Community](https://github.com/tasc-run/.github)** — Governance, templates and discussions. Read the contribution guide or join the conversation.
 
@@ -56,7 +56,7 @@ A cartridge would select a set of applications for a particular use. The [first 
 
 ## Get involved
 
-[Website source](https://github.com/tasc-run/web/tree/main/public) · [Documentation](https://github.com/tasc-run/workspace/blob/main/docs/index.md) · [Roadmap](https://github.com/orgs/tasc-run/projects/1) · [RFCs](https://github.com/tasc-run/specs/tree/main/rfcs)
+[Website source](https://github.com/tasc-run/web/tree/main/src/pages) · [Documentation](https://github.com/tasc-run/workspace/blob/main/docs/index.md) · [Roadmap](https://github.com/orgs/tasc-run/projects/1) · [RFCs](https://github.com/tasc-run/specs/tree/main/rfcs)
 
 [Issues](https://github.com/tasc-run/core/issues) · [Discussions](https://github.com/tasc-run/.github/discussions) · [Contribution guidelines](https://github.com/tasc-run/.github/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/tasc-run/.github/blob/main/SECURITY.md)
 
