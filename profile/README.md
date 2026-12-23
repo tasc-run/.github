@@ -30,12 +30,12 @@ No unnecessary distractions.
 
 ![Distinct pixel symbols for Core, Specs, Registry, Link, Gateway, Workspace, Web and Community.](https://raw.githubusercontent.com/tasc-run/.github/main/profile/assets/ecosystem.svg)
 
-- **[Core](https://github.com/tasc-run/core)** — Operating system, runtime, compiler, UI and SDK. Try the host-side manifest inspector.
+- **[Core](https://github.com/tasc-run/core)** — Operating system, runtime, compiler, UI and SDK. Try the host-side manifest inspector and [light and dark UI previews](https://github.com/tasc-run/core/blob/main/docs/index.md).
 - **[Specs](https://github.com/tasc-run/specs)** — Open specifications and protocols. Read the draft RFC, examples and decision records.
 - **[Registry](https://github.com/tasc-run/registry)** — Applications, components and cartridges. Browse the sample catalog and rebuild the index.
 - **[Gateway](https://github.com/tasc-run/gateway)** — Personal AI, MCP and synchronization. Try the local revision comparison.
 - **[Link](https://github.com/tasc-run/link)** — Companion applications. Try the command-line sync preview.
-- **[Web](https://github.com/tasc-run/web)** — Public website and documentation. Explore the static site sources and getting-started guide.
+- **[Web](https://github.com/tasc-run/web)** — Public website and documentation. Explore the theme picker and getting-started guide in the site sources.
 - **[Workspace](https://github.com/tasc-run/workspace)** — Multi-repository development environment. Use the checkout helper, checks and design system.
 - **[Community](https://github.com/tasc-run/.github)** — Governance, templates and discussions. Read the contribution guide or join the conversation.
 
@@ -50,8 +50,8 @@ A cartridge would select a set of applications for a particular use. The [first 
 **Early development — establishing the foundations.**
 
 - **Implemented** — local checks, sample data, catalog generation and development guides.
-- **Experimental** — cartridge manifests and an offline synchronization preview using fixtures.
-- **Planned** — the operating system, compiler, WebAssembly runtime, UI, installable software, native companions and optional AI services.
+- **Experimental** — cartridge manifests, themed host previews and an offline synchronization preview using fixtures.
+- **Planned** — the operating system, compiler, WebAssembly runtime, compiled UI framework, installable software, native companions and optional AI services.
 - **Hardware validation required** — boot, power, display, input and memory on the LILYGO T-Deck Pro. No device build is available.
 
 ## Get involved
