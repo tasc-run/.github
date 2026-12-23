@@ -1,3 +1,5 @@
+<img align="right" width="76" height="76" alt="" src="https://raw.githubusercontent.com/tasc-run/workspace/main/design-system/identity/community.svg">
+
 # Tasc / Community
 
 Public profile, governance, contribution guides, issue templates and community discussions for Tasc.

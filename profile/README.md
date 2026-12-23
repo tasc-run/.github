@@ -28,7 +28,7 @@ No unnecessary distractions.
 
 ## Ecosystem
 
-![Workspace connects Core, Registry, Link, Specs, Web and Gateway.](https://raw.githubusercontent.com/tasc-run/.github/main/profile/assets/ecosystem.svg)
+![Distinct pixel symbols for Core, Specs, Registry, Link, Gateway, Workspace, Web and Community.](https://raw.githubusercontent.com/tasc-run/.github/main/profile/assets/ecosystem.svg)
 
 - **[Core](https://github.com/tasc-run/core)** — Operating system, runtime, compiler, UI and SDK. Try the host-side manifest inspector.
 - **[Specs](https://github.com/tasc-run/specs)** — Open specifications and protocols. Read the draft RFC, examples and decision records.
@@ -37,6 +37,7 @@ No unnecessary distractions.
 - **[Link](https://github.com/tasc-run/link)** — Companion applications. Try the command-line sync preview.
 - **[Web](https://github.com/tasc-run/web)** — Public website and documentation. Explore the static site sources and getting-started guide.
 - **[Workspace](https://github.com/tasc-run/workspace)** — Multi-repository development environment. Use the checkout helper, checks and design system.
+- **[Community](https://github.com/tasc-run/.github)** — Governance, templates and discussions. Read the contribution guide or join the conversation.
 
 ## Architecture
 
