@@ -8,7 +8,7 @@ Open by design. Offline first. Modular by nature. Intelligent when needed.
 
 ## About
 
-Tasc is an open-source platform for modular, programmable personal computing.
+Tasc is being developed as an open-source platform for modular, programmable personal computing.
 
 Our design combines an embedded operating system, installable WebAssembly applications, a compiled declarative UI framework, interchangeable software cartridges, personal AI services and extensible hardware.
 
@@ -30,17 +30,13 @@ No unnecessary distractions.
 
 ![Workspace connects Core, Registry, Link, Specs, Web and Gateway.](https://raw.githubusercontent.com/tasc-run/.github/main/profile/assets/ecosystem.svg)
 
-Each repository has a defined role. The last column shows what you can try today.
-
-| Repository | Scope | Available today |
-| --- | --- | --- |
-| [Core](https://github.com/tasc-run/core) | Operating system, runtime, compiler, UI and SDK | Host-side manifest inspector |
-| [Specs](https://github.com/tasc-run/specs) | Open specifications and protocols | Draft RFC, examples and decision records |
-| [Registry](https://github.com/tasc-run/registry) | Applications, components and cartridges | Sample catalog and reproducible index |
-| [Gateway](https://github.com/tasc-run/gateway) | Personal AI, MCP and synchronization | Local revision comparison |
-| [Link](https://github.com/tasc-run/link) | Companion applications | Command-line sync preview |
-| [Web](https://github.com/tasc-run/web) | Public website and documentation | Static site sources and getting-started guide |
-| [Workspace](https://github.com/tasc-run/workspace) | Multi-repository development environment | Checkout helper, checks and design system |
+- **[Core](https://github.com/tasc-run/core)** — Operating system, runtime, compiler, UI and SDK. Try the host-side manifest inspector.
+- **[Specs](https://github.com/tasc-run/specs)** — Open specifications and protocols. Read the draft RFC, examples and decision records.
+- **[Registry](https://github.com/tasc-run/registry)** — Applications, components and cartridges. Browse the sample catalog and rebuild the index.
+- **[Gateway](https://github.com/tasc-run/gateway)** — Personal AI, MCP and synchronization. Try the local revision comparison.
+- **[Link](https://github.com/tasc-run/link)** — Companion applications. Try the command-line sync preview.
+- **[Web](https://github.com/tasc-run/web)** — Public website and documentation. Explore the static site sources and getting-started guide.
+- **[Workspace](https://github.com/tasc-run/workspace)** — Multi-repository development environment. Use the checkout helper, checks and design system.
 
 ## Architecture
 
