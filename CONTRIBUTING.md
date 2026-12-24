@@ -21,5 +21,16 @@ observations are useful even when you cannot provide a patch.
 
 Follow the [code of conduct](https://github.com/tasc-run/.github/blob/main/CODE_OF_CONDUCT.md)
 and [governance process](https://github.com/tasc-run/.github/blob/main/GOVERNANCE.md).
-Only submit material you have permission to share. Identify third-party sources
-and their terms in the pull request.
+
+## Licensing contributions
+
+Only submit work you can share under the terms in the target repository’s
+README. Original Core code and examples use MPL 2.0. Other original code
+and examples use Apache 2.0. Original documentation and specifications use
+CC BY 4.0. Code excerpts retain the applicable code license.
+
+CC0 applies only to original metadata in Registry’s `index.json` and
+`cartridges/field-notes.json`. Identify third-party material, its source and
+terms in the pull request. Preserve existing notices and flag any change to
+[reserved brand assets](https://github.com/tasc-run/.github/blob/main/BRAND.md)
+for separate rights review.

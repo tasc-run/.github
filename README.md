@@ -30,4 +30,10 @@ See the [development guide](docs/index.md) for examples and limitations.
 
 ## License
 
-No license has been selected for this repository yet. No separate permission for data or artwork is implied. Third-party tools retain their own licenses.
+Original documentation, community policies and template prose are under
+[CC BY 4.0](LICENSE). Original configuration code and code examples are under
+[Apache 2.0](LICENSES/Apache-2.0.txt).
+
+The Tasc name, logos, illustrations and other visual assets are reserved under
+the [brand policy](BRAND.md).
+Third-party material, including fonts and dependencies, retains its own terms.
