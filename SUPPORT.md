@@ -1,5 +1,9 @@
 # Getting help
 
+Start with the [documentation](https://docs.tasc.run/) or try the
+[browser simulator](https://sim.tasc.run/). The [QEMU firmware and App Manager](https://github.com/tasc-run/workspace/blob/main/docs/index.md#app-manager)
+run locally. When reporting a problem, say which environment you used.
+
 - **Setup or usage questions** — search [Discussions](https://github.com/tasc-run/.github/discussions)
   and start a discussion if needed. Include the repository, commit, environment,
   command and redacted output.

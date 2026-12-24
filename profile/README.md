@@ -6,13 +6,17 @@
 
 Open by design. Offline first. Modular by nature. Intelligent when needed.
 
+[Try the simulator](https://sim.tasc.run/) · [Read the docs](https://docs.tasc.run/) · [Browse the registry](https://registry.tasc.run/)
+
 ## About
 
 Tasc is an open-source platform for modular, programmable personal computing.
 
 Our design combines an embedded operating system, installable WebAssembly applications, a compiled declarative UI framework, interchangeable software cartridges, personal AI services and extensible hardware.
 
-The first reference device is the LILYGO T-Deck Pro, but Tasc is designed to evolve across multiple hardware platforms. The current experiments run on a development computer. Hardware validation is still required.
+The first reference device is the LILYGO T-Deck Pro, but Tasc is designed to evolve across multiple hardware platforms. Validation on the board is still ahead.
+
+Try Notes, Clock and Timer in the browser. Write a note in Essential, switch to Focus and open Notes again. The simulator keeps the note in your browser. To run the actual firmware, [start QEMU locally](https://github.com/tasc-run/workspace/blob/main/docs/index.md#run-tasc-locally).
 
 ## Manifesto
 
@@ -28,35 +32,39 @@ No unnecessary distractions.
 
 ## Ecosystem
 
+Try [cartridges](https://sim.tasc.run/) or [run Rust and TinyGo Core in your browser](https://sim.tasc.run/core/). The [firmware lab](https://lab.tasc.run/) explains how to run the ESP32-S3 image locally in QEMU.
+
 ![Distinct pixel symbols for Core, Specs, Registry, Link, Gateway, Workspace, Web and Community.](https://raw.githubusercontent.com/tasc-run/.github/main/profile/assets/ecosystem.svg)
 
-- **[Core](https://github.com/tasc-run/core)** — Operating system, runtime, compiler, UI and SDK. Try the host-side manifest inspector and [light and dark UI previews](https://github.com/tasc-run/core/blob/main/docs/index.md).
-- **[Specs](https://github.com/tasc-run/specs)** — Open specifications and protocols. Read the draft RFC, examples and decision records.
-- **[Registry](https://github.com/tasc-run/registry)** — Applications, components and cartridges. Browse the sample catalog and rebuild the index.
-- **[Gateway](https://github.com/tasc-run/gateway)** — Personal AI, MCP and synchronization. Try the local revision comparison.
-- **[Link](https://github.com/tasc-run/link)** — Companion applications. Try the command-line sync preview.
-- **[Web](https://github.com/tasc-run/web)** — Public website and documentation. Astro builds the home page and guide with the same theme and control definitions as the Core previews.
-- **[Workspace](https://github.com/tasc-run/workspace)** — Multi-repository development environment. Use the checkout helper, checks and design system.
+- **[Core](https://github.com/tasc-run/core)** — Firmware, WebAssembly runtime, App Manager and the [browser simulator](https://sim.tasc.run/). Explore the [UI previews](https://github.com/tasc-run/core/blob/main/docs/index.md#shared-controls).
+- **[Specs](https://github.com/tasc-run/specs)** — Drafts for cartridge manifests and app packages, test vectors and architecture decisions.
+- **[Registry](https://github.com/tasc-run/registry)** — [Sample catalog](https://registry.tasc.run/) and tools to reproduce its index.
+- **[Gateway](https://github.com/tasc-run/gateway)** — Local revision comparison for synchronization. Personal AI services and MCP integration are planned.
+- **[Link](https://github.com/tasc-run/link)** — Command-line sync preview for future companion apps.
+- **[Web](https://github.com/tasc-run/web)** — Public website and [documentation](https://docs.tasc.run/).
+- **[Workspace](https://github.com/tasc-run/workspace)** — Multi-repository setup, shared design system and compatibility tests for both cores.
 - **[Community](https://github.com/tasc-run/.github)** — Governance, templates and discussions. Read the contribution guide or join the conversation.
 
 ## Architecture
 
-![Target design. The TSX-to-WASM compiler produces applications for a WebAssembly runtime on native services and hardware abstraction. Software cartridges, companion applications and a personal gateway are planned.](https://raw.githubusercontent.com/tasc-run/.github/main/profile/assets/architecture.svg)
+![Local QEMU firmware runs installable WebAssembly Notes apps on a Rust or TinyGo Core with native services and ESP-IDF drivers. A TSX-to-WASM compiler, on-device cartridge loading, companion apps and a personal gateway are planned.](https://raw.githubusercontent.com/tasc-run/.github/main/profile/assets/architecture.svg)
 
-A cartridge would select a set of applications for a particular use. The [first proposal](https://github.com/tasc-run/specs/blob/main/rfcs/0001-cartridge-manifest.md) explores how to describe that set. An offline device should be useful on its own, with a companion and personal gateway available by choice.
+The [cartridge draft](https://github.com/tasc-run/specs/blob/main/rfcs/0001-cartridge-manifest.md) lists app IDs. A [`.tasc` package](https://github.com/tasc-run/specs/blob/main/rfcs/0002-app-package.md) carries one WebAssembly module and its requested permissions.
+
+In local QEMU, [App Manager](https://github.com/tasc-run/workspace/blob/main/docs/index.md#app-manager) can install, update and remove trusted Notes packages without rebuilding the firmware. Every new installation or update can read the shared note. Editing requires a separate grant. The experiment has no publisher authentication or sandbox for untrusted code.
 
 ## Project status
 
 **Early development — establishing the foundations.**
 
-- **Implemented** — local checks, sample data, catalog generation and development guides.
-- **Experimental** — cartridge manifests, themed host previews and an offline synchronization preview using fixtures.
-- **Planned** — the operating system, compiler, WebAssembly runtime, compiled UI framework, installable software, native companions and optional AI services.
-- **Hardware validation required** — boot, power, display, input and memory on the LILYGO T-Deck Pro. No device build is available.
+- **Implemented** — browser simulator, offline manifest checks, sample catalog generation and development guides.
+- **Experimental** — The browser runs Rust and TinyGo Core as WebAssembly. In QEMU, both firmware builds run Rust and Go Notes apps and preserve the note across restarts. Rust is the reference Core. Sync previews use sample data.
+- **Planned** — TSX-to-WASM compiler, compiled UI framework, SDK, on-device cartridge loading, native companion apps and optional AI services.
+- **Hardware validation required** — boot, power, display, input and memory on the LILYGO T-Deck Pro. Keep emulator images off physical boards.
 
 ## Get involved
 
-[Website](https://tasc.run) · [Documentation](https://tasc.run/docs/) · [Development setup](https://github.com/tasc-run/workspace/blob/main/docs/index.md) · [Roadmap](https://github.com/orgs/tasc-run/projects/1) · [RFCs](https://github.com/tasc-run/specs/tree/main/rfcs)
+[Website](https://tasc.run/) · [Documentation](https://docs.tasc.run/) · [Development setup](https://github.com/tasc-run/workspace/blob/main/docs/index.md) · [Roadmap](https://github.com/orgs/tasc-run/projects/1) · [RFCs](https://github.com/tasc-run/specs/tree/main/rfcs)
 
 [Issues](https://github.com/tasc-run/core/issues) · [Discussions](https://github.com/tasc-run/.github/discussions) · [Contribution guidelines](https://github.com/tasc-run/.github/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/tasc-run/.github/blob/main/SECURITY.md)
 
