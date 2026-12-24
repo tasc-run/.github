@@ -47,19 +47,19 @@ Try [cartridges](https://sim.tasc.run/) or [run Rust and TinyGo Core in your bro
 
 ## Architecture
 
-![Local QEMU firmware runs installable WebAssembly Notes and Timer apps on a Rust or TinyGo Core with native services and ESP-IDF drivers. A TSX-to-WASM compiler, on-device cartridge loading, companion apps and a personal gateway are planned.](https://raw.githubusercontent.com/tasc-run/.github/main/profile/assets/architecture.svg)
+![Local QEMU firmware runs installable WebAssembly Notes, Timer and Calculator apps on a Rust or TinyGo Core with native services and ESP-IDF drivers. General TSX compilation, on-device cartridge loading, companion apps and a personal gateway are planned.](https://raw.githubusercontent.com/tasc-run/.github/main/profile/assets/architecture.svg)
 
 The [cartridge draft](https://github.com/tasc-run/specs/blob/main/rfcs/0001-cartridge-manifest.md) lists app IDs. A [`.tasc` package](https://github.com/tasc-run/specs/blob/main/rfcs/0002-app-package.md) carries one WebAssembly module and its requested permissions.
 
-In local QEMU, [App Manager](https://github.com/tasc-run/workspace/blob/main/docs/index.md#app-manager) can install, update and remove trusted packages without rebuilding the firmware. Notes apps share one document. [Timer](https://docs.tasc.run/#timer) stores private progress with your permission. New installations and updates start read-only. The experiment has no publisher authentication or sandbox for untrusted code.
+In local QEMU, [App Manager](https://github.com/tasc-run/workspace/blob/main/docs/index.md#app-manager) can install, update and remove trusted packages without rebuilding the firmware. Notes apps share one document. [Timer](https://docs.tasc.run/#timer) and [Calculator](https://docs.tasc.run/#calculator) keep private data with your permission. New installations and updates start read-only. The experiment has no publisher authentication or sandbox for untrusted code.
 
 ## Project status
 
 **Early development — establishing the foundations.**
 
 - **Implemented** — browser simulator, offline manifest checks, sample catalog generation and development guides.
-- **Experimental** — The browser runs Rust and TinyGo Core as WebAssembly. [Home, Status, About, Notes, Settings and Timer](https://sim.tasc.run/core/) share their native renderer and [Tasc Terminal](https://github.com/tasc-run/core/tree/main/firmware/fonts) with the firmware. Open Settings from Home to inspect the device and adjust text, theme or sensor access. Try [the shared controls](https://docs.tasc.run/#note-preview) on the website. Explore the e-paper target and simulate a missing service in the [Hardware lab](https://docs.tasc.run/#hardware-lab). Both local QEMU builds run Rust and Go apps and preserve saved state across restarts. Rust is the reference Core. Sync previews use sample data.
-- **Planned** — TSX-to-WASM compiler, compiled UI framework, general app SDK, on-device cartridge loading, native companion apps and optional AI services.
+- **Experimental** — The browser runs Rust and TinyGo Core as WebAssembly. [Home, Status, About, Notes, Settings and Timer](https://sim.tasc.run/core/) share their native renderer and [Tasc Terminal](https://github.com/tasc-run/core/tree/main/firmware/fonts) with the firmware. Open Settings from Home to inspect the device and adjust text, theme or sensor access. Try [Calculator and the shared controls](https://ui.tasc.run/) or [run Calculator in System Core](https://sim.tasc.run/core/?app=calculator). The [app SDK](https://github.com/tasc-run/core/tree/main/sdk) compiles a limited TSX grid for Rust and Go guests. Explore the e-paper target and simulate a missing service in the [Hardware lab](https://docs.tasc.run/#hardware-lab). Both local QEMU builds run Rust and Go apps and preserve saved state across restarts. Rust is the reference Core. Sync previews use sample data.
+- **Planned** — General TSX-to-WASM compilation, more app layouts, on-device cartridge loading, native companion apps and optional AI services.
 - **Hardware validation required** — boot, power, display, input and memory on the LILYGO T-Deck Pro. Keep emulator images off physical boards.
 
 ## Get involved
