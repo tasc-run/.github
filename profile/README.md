@@ -8,7 +8,7 @@ Open by design. Offline first. Modular by nature. Intelligent when needed.
 
 ## About
 
-Tasc is being developed as an open-source platform for modular, programmable personal computing.
+Tasc is an open-source platform for modular, programmable personal computing.
 
 Our design combines an embedded operating system, installable WebAssembly applications, a compiled declarative UI framework, interchangeable software cartridges, personal AI services and extensible hardware.
 
@@ -56,16 +56,18 @@ A cartridge would select a set of applications for a particular use. The [first 
 
 ## Get involved
 
-[Website source](https://github.com/tasc-run/web/tree/main/src/pages) · [Documentation](https://github.com/tasc-run/workspace/blob/main/docs/index.md) · [Roadmap](https://github.com/orgs/tasc-run/projects/1) · [RFCs](https://github.com/tasc-run/specs/tree/main/rfcs)
+[Website](https://tasc.run) · [Documentation](https://tasc.run/docs/) · [Development setup](https://github.com/tasc-run/workspace/blob/main/docs/index.md) · [Roadmap](https://github.com/orgs/tasc-run/projects/1) · [RFCs](https://github.com/tasc-run/specs/tree/main/rfcs)
 
 [Issues](https://github.com/tasc-run/core/issues) · [Discussions](https://github.com/tasc-run/.github/discussions) · [Contribution guidelines](https://github.com/tasc-run/.github/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/tasc-run/.github/blob/main/SECURITY.md)
 
 ## License
 
-Open source is the project’s goal. A license has not yet been adopted for the code, data or brand assets. Until terms are published, please do not assume permission to redistribute them. Third-party tools and typefaces retain their own licenses.
+[Core](https://github.com/tasc-run/core#license) uses MPL 2.0. Other original software uses Apache 2.0. Core material keeps its license when used in Web. Documentation and specifications use CC BY 4.0. Only the original [Registry metadata identified here](https://github.com/tasc-run/registry#license) is dedicated under CC0 1.0.
+
+The Tasc name and visual identity are reserved under the [brand policy](https://github.com/tasc-run/.github/blob/main/BRAND.md). Third-party software, fonts and other materials retain their own terms.
 
 ---
 
 Founded on December 23, 2026.
 
-`https://tasc.run` · Domain verified. Website launch pending.
+[https://tasc.run](https://tasc.run)
