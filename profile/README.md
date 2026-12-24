@@ -58,7 +58,7 @@ In local QEMU, [App Manager](https://github.com/tasc-run/workspace/blob/main/doc
 **Early development — establishing the foundations.**
 
 - **Implemented** — browser simulator, offline manifest checks, sample catalog generation and development guides.
-- **Experimental** — The browser runs Rust and TinyGo Core as WebAssembly. [Home, Status, About and Notes](https://sim.tasc.run/core/) share their native renderer and [Tasc Terminal](https://github.com/tasc-run/core/tree/main/firmware/fonts) with the firmware. In QEMU, both firmware builds run Rust and Go Notes apps and preserve the note across restarts. Rust is the reference Core. Sync previews use sample data.
+- **Experimental** — The browser runs Rust and TinyGo Core as WebAssembly. [Home, Status, About, Notes and Settings](https://sim.tasc.run/core/) share their native renderer and [Tasc Terminal](https://github.com/tasc-run/core/tree/main/firmware/fonts) with the firmware. Open Settings from Home to change text size and theme. In local QEMU, both firmware builds run Rust and Go Notes apps and preserve the note and display settings across restarts. Rust is the reference Core. Sync previews use sample data.
 - **Planned** — TSX-to-WASM compiler, compiled UI framework, SDK, on-device cartridge loading, native companion apps and optional AI services.
 - **Hardware validation required** — boot, power, display, input and memory on the LILYGO T-Deck Pro. Keep emulator images off physical boards.
 
