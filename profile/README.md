@@ -62,7 +62,7 @@ Follow the [firmware lab](https://lab.tasc.run/) to run the ESP32-S3 image local
 
 - **Available now** — Browser experiments, local QEMU builds, offline manifest checks and a reproducible sample catalog. [Calendar, Clock and Tasks](https://docs.tasc.run/#calendar) share a scheduler and notifications. Link and Gateway only compare sample revisions offline.
 - **On the [roadmap](https://github.com/tasc-run/specs/blob/main/docs/roadmap.md)** — More declarative layouts, a Today view, widgets, physical cartridges, companion sync, optional AI services and offline maps.
-- **Hardware validation required** — The [Hardware lab](https://docs.tasc.run/#hardware-lab) simulates device conditions. Boot, power, display, input and memory still need testing on the first reference board, the LILYGO T-Deck Pro. The experimental [microSD driver](https://github.com/tasc-run/core/tree/main/firmware/drivers/cartridge) awaits [testing on both board revisions](https://github.com/tasc-run/core/issues/1). Keep emulator images off physical boards.
+- **Hardware validation required** — The [Hardware lab](https://docs.tasc.run/#hardware-lab) simulates device conditions. Boot, power, display, input and memory still need testing on the first reference board, the LILYGO T-Deck Pro. The [onboard GPS and radio status check](https://docs.tasc.run/#onboard-bench) and [microSD driver](https://github.com/tasc-run/core/tree/main/firmware/drivers/cartridge) await [testing on both board revisions](https://github.com/tasc-run/core/issues/1). Mesh and Find Me still use an external radio companion for physical trials. Keep emulator images off physical boards.
 
 ## Get involved
 
