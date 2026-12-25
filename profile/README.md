@@ -16,7 +16,8 @@ Tasc is an open-source operating system for pocket computers. You can change the
 
 - **Run an app.** Open [Calculator](https://sim.tasc.run/core/?app=calculator), [Ledger](https://sim.tasc.run/core/?app=ledger) or [Contacts](https://sim.tasc.run/core/?app=contacts). System Core runs the same WebAssembly packages as the firmware in local QEMU. Try switching between the reference Rust Core and the experimental TinyGo Core.
 - **Compare two views.** [Tasc UI](https://ui.tasc.run/) shows Calculator with HTML controls and with the native monochrome renderer. [System screens](https://docs.tasc.run/#declarative-ui) use compiled TSX templates. The [app SDK](https://github.com/tasc-run/core/tree/main/sdk) supports a smaller layout with two text bindings and a button grid. Core handles focus and input.
-- **Move your work.** Add a task on Device A with a [virtual cartridge](https://sim.tasc.run/core/#cartridge-lab) inserted. Eject it, switch to Device B and insert it again to finish the task. You can also carry [Calculator history](https://docs.tasc.run/#portable-sqlite) or [Contacts](https://docs.tasc.run/#portable-contacts) while leaving the apps installed locally. Use sample data only. Storage is unencrypted.
+- **Move your work.** Add a task on Device A with a [virtual cartridge](https://sim.tasc.run/core/#cartridge-lab) inserted. Eject it, switch to Device B and insert it again to finish the task. You can also carry [Calculator history](https://docs.tasc.run/#portable-sqlite) or [Contacts](https://docs.tasc.run/#portable-contacts) while leaving the apps installed locally. The standard demo stores data in plaintext.
+- **[Try Secure Storage](https://sim.tasc.run/core/?secure=1#cartridge-lab).** Save a sample contact on an encrypted cartridge on A. Open it as a guest on B and C with the cartridge code alone. Their private data stays locked. [Follow the walkthrough](https://docs.tasc.run/#secure-storage) to bring edits back to A. Both demos are experimental. Use sample data only.
 
 The separate [profile demo](https://sim.tasc.run/) switches between Essential and Focus. Both profiles share one browser note, separate from System Core.
 
@@ -59,7 +60,7 @@ Follow the [firmware lab](https://lab.tasc.run/) to run the ESP32-S3 image local
 
 - **Available now** — Browser experiments, local QEMU builds, offline manifest checks and a reproducible sample catalog. [Calendar, Clock and Tasks](https://docs.tasc.run/#calendar) share a scheduler and notifications. Link and Gateway only compare sample revisions offline.
 - **On the [roadmap](https://github.com/tasc-run/specs/blob/main/docs/roadmap.md)** — More declarative layouts, a Today view, widgets, physical cartridges, companion sync, optional AI services and offline maps.
-- **Hardware validation required** — The [Hardware lab](https://docs.tasc.run/#hardware-lab) simulates device conditions. Boot, power, display, input and memory still need testing on the first reference board, the LILYGO T-Deck Pro. Keep emulator images off physical boards.
+- **Hardware validation required** — The [Hardware lab](https://docs.tasc.run/#hardware-lab) simulates device conditions. Boot, power, display, input and memory still need testing on the first reference board, the LILYGO T-Deck Pro. The experimental [microSD driver](https://github.com/tasc-run/core/tree/main/firmware/drivers/cartridge) awaits [testing on both board revisions](https://github.com/tasc-run/core/issues/1). Keep emulator images off physical boards.
 
 ## Get involved
 
