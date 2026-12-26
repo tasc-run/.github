@@ -16,6 +16,7 @@ Tasc is an open-source operating system for pocket computers. You can change the
 
 - **Run an app.** Open [Calculator](https://sim.tasc.run/core/?app=calculator), [Ledger](https://sim.tasc.run/core/?app=ledger) or [Contacts](https://sim.tasc.run/core/?app=contacts). System Core runs the same WebAssembly packages as the firmware in local QEMU. Try switching between the reference Rust Core and the experimental TinyGo Core.
 - **Plan a trip.** Reuse a checklist in [Pack](https://sim.tasc.run/core/?app=pack), convert distances in [Units](https://sim.tasc.run/core/?app=units) and read a simulated position in [Trail](https://sim.tasc.run/core/?app=trail).
+- **[Find a virtual device](https://sim.tasc.run/core/?app=finder).** Approve a phone in Settings, ring the simulated T-Deck and test a [separation alert](https://docs.tasc.run/#lost-device). The experiment runs locally without Bluetooth or location access.
 - **Try the [Field lab](https://docs.tasc.run/#field-lab).** Send a short message in [Mesh](https://sim.tasc.run/core/?app=mesh) or share test coordinates in [Find Me](https://sim.tasc.run/core/?app=find-me). Choose whether the virtual peer receives the message. The browser sends no radio signal and contacts no emergency service.
 - **Compare two views.** [Tasc UI](https://ui.tasc.run/) shows Calculator with HTML controls and with the native monochrome renderer. [System screens](https://docs.tasc.run/#declarative-ui) use compiled TSX templates. The [app SDK](https://github.com/tasc-run/core/tree/main/sdk) supports a smaller layout with two text bindings and a button grid. Core handles focus and input.
 - **Move your work.** Add a task on Device A with a [virtual cartridge](https://sim.tasc.run/core/#cartridge-lab) inserted. Eject it, switch to Device B and insert it again to finish the task. You can also carry [Calculator history](https://docs.tasc.run/#portable-sqlite) or [Contacts](https://docs.tasc.run/#portable-contacts) while leaving the apps installed locally. The standard demo stores data in plaintext.
@@ -43,7 +44,7 @@ No unnecessary distractions.
 - **[Specs](https://github.com/tasc-run/specs)** — Drafts for cartridge manifests, app packages and portable cartridges, test vectors and architecture decisions.
 - **[Registry](https://github.com/tasc-run/registry)** — [Sample catalog](https://registry.tasc.run/) and tools to reproduce its index.
 - **[Gateway](https://github.com/tasc-run/gateway)** — Local revision comparison for synchronization. Personal AI services and MCP integration are planned.
-- **[Link](https://github.com/tasc-run/link)** — Command-line sync preview for future companion apps.
+- **[Link](https://github.com/tasc-run/link)** — Two virtual phones for local device recovery tests and a command-line sync preview.
 - **[Web](https://github.com/tasc-run/web)** — Public website and [documentation](https://docs.tasc.run/).
 - **[Workspace](https://github.com/tasc-run/workspace)** — Multi-repository setup, shared design system and compatibility tests for both cores.
 - **[Community](https://github.com/tasc-run/.github)** — Governance, templates and discussions. Read the contribution guide or join the conversation.
