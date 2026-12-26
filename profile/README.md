@@ -6,7 +6,7 @@
 
 Open by design. Offline first. Modular by nature. Intelligent when needed.
 
-[Explore Tasc](https://tasc.run/) · [Try System Core](https://sim.tasc.run/core/) · [Read the docs](https://docs.tasc.run/) · [Browse the registry](https://registry.tasc.run/)
+[Explore Tasc](https://tasc.run/) · [Try System Core](https://sim.tasc.run/core/) · [Read the docs](https://docs.tasc.run/) · [Browse the registry](https://registry.tasc.run/) · [Help wanted](https://tasc.run/contributors/#start)
 
 ## About
 
@@ -76,7 +76,14 @@ Follow the [firmware lab](https://lab.tasc.run/) to run the ESP32-S3 image local
 
 ## Get involved
 
-[Meet the contributors and choose a first task](https://tasc.run/contributors/). You can [review a cartridge design decision](https://github.com/tasc-run/specs/issues/1) or [reproduce an offline sync problem](https://github.com/tasc-run/link/issues/1) without a board. Each repository has a `CONTRIBUTORS.md` with a small exercise and a way to check the result.
+[Meet the contributors and choose a first task](https://tasc.run/contributors/). These [help wanted issues](https://github.com/search?q=org%3Atasc-run+is%3Aissue+is%3Aopen+label%3A%22help+wanted%22&type=issues) include commands you can run without a board.
+
+- **Documentation** · [Explain why a relay drops a packet at 900 seconds](https://github.com/tasc-run/find/issues/1).
+- **Rust and Go** · [Test the same timestamps on both cores](https://github.com/tasc-run/core/issues/3).
+- **WebAssembly** · [Check what happens when the simulator gets a 404](https://github.com/tasc-run/core/issues/4).
+- **TypeScript** · [Test a Gateway with an empty inventory](https://github.com/tasc-run/gateway/issues/1).
+
+Check the comments before starting. You can also [review a cartridge design decision](https://github.com/tasc-run/specs/issues/1), [reproduce an offline sync problem](https://github.com/tasc-run/link/issues/1) or ask a question in [Developer support](https://github.com/orgs/tasc-run/discussions/categories/developer-support).
 
 [Website](https://tasc.run/) · [Documentation](https://docs.tasc.run/) · [Development setup](https://github.com/tasc-run/workspace/blob/main/docs/index.md) · [Roadmap](https://github.com/orgs/tasc-run/projects/1) · [RFCs](https://github.com/tasc-run/specs/tree/main/rfcs)
 
