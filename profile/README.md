@@ -76,6 +76,8 @@ Follow the [firmware lab](https://lab.tasc.run/) to run the ESP32-S3 image local
 
 ## Get involved
 
+[Meet the contributors and choose a first task](https://tasc.run/contributors/). You can [review a cartridge design decision](https://github.com/tasc-run/specs/issues/1) or [reproduce an offline sync problem](https://github.com/tasc-run/link/issues/1) without a board. Each repository has a `CONTRIBUTORS.md` with a small exercise and a way to check the result.
+
 [Website](https://tasc.run/) · [Documentation](https://docs.tasc.run/) · [Development setup](https://github.com/tasc-run/workspace/blob/main/docs/index.md) · [Roadmap](https://github.com/orgs/tasc-run/projects/1) · [RFCs](https://github.com/tasc-run/specs/tree/main/rfcs)
 
 [Issues](https://github.com/tasc-run/core/issues) · [Discussions](https://github.com/tasc-run/.github/discussions) · [Contribution guidelines](https://github.com/tasc-run/.github/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/tasc-run/.github/blob/main/SECURITY.md)

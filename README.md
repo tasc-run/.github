@@ -4,7 +4,7 @@
 
 Public profile, governance, contribution guides, issue templates and community discussions for Tasc.
 
-[Project page](https://community.tasc.run/) · [Documentation](docs/index.md) · [Roadmap](https://github.com/orgs/tasc-run/projects/1) · [Discussions](https://github.com/tasc-run/.github/discussions) · [Contributing](https://github.com/tasc-run/.github/blob/main/CONTRIBUTING.md)
+[Project page](https://community.tasc.run/) · [Documentation](docs/index.md) · [Roadmap](https://github.com/orgs/tasc-run/projects/1) · [Discussions](https://github.com/tasc-run/.github/discussions) · [Contributors](CONTRIBUTORS.md) · [Contributing](CONTRIBUTING.md)
 
 ## Project status
 

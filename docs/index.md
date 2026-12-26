@@ -1,5 +1,7 @@
 # Maintaining the community repository
 
+The [community contributors page](../CONTRIBUTORS.md) links to the [project directory](https://tasc.run/contributors/). Follow the [recognition process](../CONTRIBUTING.md#recognition) for contributions outside Git history.
+
 Start with the [public profile](../profile/README.md) and [contribution guide](../CONTRIBUTING.md). Use the [governance model](../GOVERNANCE.md) for cross-project decisions.
 
 Check feature claims against the [public demos and guides](https://docs.tasc.run/) and the [roadmap](https://github.com/tasc-run/specs/blob/main/docs/roadmap.md). Distinguish browser examples, local QEMU results and observations on a physical board. Keep the [home page](https://tasc.run/) and profile in step when a feature becomes available.

@@ -1,6 +1,6 @@
 # Contributing to Tasc
 
-Start with the [roadmap](https://github.com/tasc-run/specs/blob/main/docs/roadmap.md)
+Start with the [contributors and first tasks](https://tasc.run/contributors/), the [roadmap](https://github.com/tasc-run/specs/blob/main/docs/roadmap.md)
 and the affected repository’s README. Corrections, reproductions and hardware
 observations are useful even when you cannot provide a patch.
 
@@ -21,6 +21,12 @@ observations are useful even when you cannot provide a patch.
 
 Follow the [code of conduct](https://github.com/tasc-run/.github/blob/main/CODE_OF_CONDUCT.md)
 and [governance process](https://github.com/tasc-run/.github/blob/main/GOVERNANCE.md).
+
+## Recognition
+
+Each repository has a `CONTRIBUTORS.md` with a first exercise and a snapshot of public GitHub accounts credited for commits. The [project directory](https://tasc.run/contributors/#people) lists each account once. Maintainers [refresh the lists](https://github.com/tasc-run/workspace/blob/main/tools/github/README.md#contributor-credits) during releases.
+
+Testing, design, translation and review also count. To request credit without a commit, link your public contribution in the relevant issue or pull request and give the handle or name you want shown. A maintainer can add an **Acknowledgements** section after the generated credits in that repository’s `CONTRIBUTORS.md`. Ask before naming another person. Leave out email addresses, private reports and device identifiers.
 
 ## Licensing contributions
 
