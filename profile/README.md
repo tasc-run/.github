@@ -17,7 +17,6 @@ Tasc is an open-source operating system for pocket computers. You can change the
 - **Run an app.** Open [Calculator](https://sim.tasc.run/core/?app=calculator), [Ledger](https://sim.tasc.run/core/?app=ledger) or [Contacts](https://sim.tasc.run/core/?app=contacts). System Core runs the same WebAssembly packages as the firmware in local QEMU. Try switching between the reference Rust Core and the experimental TinyGo Core.
 - **Plan a trip.** Reuse a checklist in [Pack](https://sim.tasc.run/core/?app=pack), convert distances in [Units](https://sim.tasc.run/core/?app=units) and read a simulated position in [Trail](https://sim.tasc.run/core/?app=trail).
 - **[Find a virtual device](https://sim.tasc.run/core/?app=finder).** Approve a phone in Settings, ring the simulated T-Deck and test a [separation alert](https://docs.tasc.run/#lost-device). The experiment runs locally without Bluetooth or location access.
-- **[Try Tasc Find](https://docs.tasc.run/#find-relay).** Enable two virtual repeaters and disconnect the gateway. Compare a device position with a witness report. Start with the [international setup guide](https://docs.tasc.run/find/) and choose a regional checklist for your radio and solar node. Physical radio support is pending.
 - **Try the [Field lab](https://docs.tasc.run/#field-lab).** Send a short message in [Mesh](https://sim.tasc.run/core/?app=mesh) or share test coordinates in [Find Me](https://sim.tasc.run/core/?app=find-me). Choose whether the virtual peer receives the message. The browser sends no radio signal and contacts no emergency service.
 - **Compare two views.** [Tasc UI](https://ui.tasc.run/) shows Calculator with HTML controls and with the native monochrome renderer. [System screens](https://docs.tasc.run/#declarative-ui) use compiled TSX templates. The [app SDK](https://github.com/tasc-run/core/tree/main/sdk) supports a smaller layout with two text bindings and a button grid. Core handles focus and input.
 - **Move your work.** Add a task on Device A with a [virtual cartridge](https://sim.tasc.run/core/#cartridge-lab) inserted. Eject it, switch to Device B and insert it again to finish the task. You can also carry [Calculator history](https://docs.tasc.run/#portable-sqlite) or [Contacts](https://docs.tasc.run/#portable-contacts) while leaving the apps installed locally. The standard demo stores data in plaintext.
@@ -36,6 +35,14 @@ No vendor lock-in.<br>
 No unnecessary distractions.
 
 **Carry what matters.**
+
+## [Tasc Find](https://tasc.run/find/)
+
+An open, experimental protocol for finding lost devices over LoRa. Community repeaters forward encrypted reports without reading the coordinates. You can [try a standalone relay](https://tasc.run/find/#relay) or [check your own implementation](https://github.com/tasc-run/specs/tree/main/find) without Tasc OS, a Tasc device or an account.
+
+[Packet format](https://github.com/tasc-run/specs/blob/main/docs/find-network.md) · [International and regional guides](https://docs.tasc.run/find/guide/) · [Simulated network](https://docs.tasc.run/#find-relay)
+
+The radio profile, hardware validation and field safeguards are still open. No automatic Meshtastic or MeshCore interoperability is available.
 
 ## Ecosystem
 
