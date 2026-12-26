@@ -36,23 +36,24 @@ No unnecessary distractions.
 
 **Carry what matters.**
 
-## [Tasc Find](https://tasc.run/find/)
+## [Tasc Find](https://find.tasc.run/)
 
-An open, experimental protocol for finding lost devices over LoRa. Community repeaters forward encrypted reports without reading the coordinates. You can [try a standalone relay](https://tasc.run/find/#relay) or [check your own implementation](https://github.com/tasc-run/specs/tree/main/find) without Tasc OS, a Tasc device or an account.
+An open, experimental protocol for finding lost devices over LoRa. Community repeaters forward encrypted reports without reading the coordinates. You can [try a standalone relay](https://find.tasc.run/#relay) or [check your own implementation](https://github.com/tasc-run/find/tree/main/find) without Tasc OS, a Tasc device or an account.
 
-[Packet format](https://github.com/tasc-run/specs/blob/main/docs/find-network.md) · [International and regional guides](https://docs.tasc.run/find/guide/) · [Simulated network](https://docs.tasc.run/#find-relay)
+[Repository](https://github.com/tasc-run/find) · [Packet format](https://github.com/tasc-run/find/blob/main/docs/find-network.md) · [International and regional guides](https://find.tasc.run/guide/) · [Simulated network](https://docs.tasc.run/#find-relay)
 
 The radio profile, hardware validation and field safeguards are still open. No automatic Meshtastic or MeshCore interoperability is available.
 
 ## Ecosystem
 
-![Distinct pixel symbols for Core, Specs, Registry, Link, Gateway, Workspace, Web and Community.](https://raw.githubusercontent.com/tasc-run/.github/main/profile/assets/ecosystem.svg)
+![Distinct pixel symbols for Core, Specs, Registry, Link, Gateway, Workspace, Web, Community and Tasc Find.](https://raw.githubusercontent.com/tasc-run/.github/main/profile/assets/ecosystem.svg)
 
 - **[Core](https://github.com/tasc-run/core)** — Firmware, WebAssembly runtime, App Manager and the [browser simulator](https://sim.tasc.run/core/).
 - **[Specs](https://github.com/tasc-run/specs)** — Drafts for cartridge manifests, app packages and portable cartridges, test vectors and architecture decisions.
 - **[Registry](https://github.com/tasc-run/registry)** — [Sample catalog](https://registry.tasc.run/) and tools to reproduce its index.
 - **[Gateway](https://github.com/tasc-run/gateway)** — Local revision comparison and a temporary queue for encrypted Tasc Find reports. Personal AI services and MCP integration are planned.
 - **[Link](https://github.com/tasc-run/link)** — Virtual phone pairing, encrypted test positions and a command-line sync preview.
+- **[Tasc Find](https://github.com/tasc-run/find)** — Open LoRa protocol experiment, standalone relay tests and regional hardware guides.
 - **[Web](https://github.com/tasc-run/web)** — Public website and [documentation](https://docs.tasc.run/).
 - **[Workspace](https://github.com/tasc-run/workspace)** — Multi-repository setup, shared design system and compatibility tests for both cores.
 - **[Community](https://github.com/tasc-run/.github)** — Governance, templates and discussions. Read the contribution guide or join the conversation.
@@ -69,7 +70,7 @@ Follow the [firmware lab](https://lab.tasc.run/) to run the ESP32-S3 image local
 
 **Early development — establishing the foundations.**
 
-- **Available now** — Browser experiments, local QEMU builds, offline manifest checks and a reproducible sample catalog. [Calendar, Clock and Tasks](https://docs.tasc.run/#calendar) share a scheduler and notifications. Link and Gateway only compare sample revisions offline.
+- **Available now** — Browser experiments, local QEMU builds, offline manifest checks and a reproducible sample catalog. [Calendar, Clock and Tasks](https://docs.tasc.run/#calendar) share a scheduler and notifications. Link and Gateway can compare sample revisions offline and simulate delayed delivery of encrypted Find reports.
 - **On the [roadmap](https://github.com/tasc-run/specs/blob/main/docs/roadmap.md)** — More declarative layouts, a Today view, widgets, physical cartridges, companion sync, optional AI services and offline maps.
 - **Hardware validation required** — The [Hardware lab](https://docs.tasc.run/#hardware-lab) simulates device conditions. Boot, power, display, input and memory still need testing on the first reference board, the LILYGO T-Deck Pro. The [onboard GPS and radio status check](https://docs.tasc.run/#onboard-bench) and [microSD driver](https://github.com/tasc-run/core/tree/main/firmware/drivers/cartridge) await [testing on both board revisions](https://github.com/tasc-run/core/issues/1). Mesh and Find Me still use an external radio companion for physical trials. Keep emulator images off physical boards.
 
